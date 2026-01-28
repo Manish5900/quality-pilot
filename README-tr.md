@@ -107,7 +107,7 @@ Nanobrowser’ı kendiniz derlemek isterseniz şu adımları izleyin:
 
 2. **Depoyu Klonlayın**:
    ```bash
-   git clone https://github.com/nanobrowser/nanobrowser.git
+   git clone https://github.com/Manish5900/quality-pilot.git
    cd nanobrowser
    ```
 

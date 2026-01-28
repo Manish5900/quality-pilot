@@ -114,7 +114,7 @@ If you prefer to build Nanobrowser yourself, follow these steps:
 
 2. **Clone the Repository**:
    ```bash
-   git clone https://github.com/nanobrowser/nanobrowser.git
+   git clone https://github.com/Manish5900/quality-pilot.git
    cd nanobrowser
    ```
 

@@ -111,7 +111,7 @@ Nanobrowser 是一款在瀏覽器中執行的開放原始碼 AI 網頁自動化�
 
 2. **複製儲存庫**：
    ```bash
-   git clone https://github.com/nanobrowser/nanobrowser.git
+   git clone https://github.com/Manish5900/quality-pilot.git
    cd nanobrowser
    ```
 

@@ -98,7 +98,7 @@ Si prefieres compilar QualityPilot por ti mismo, sigue estos pasos:
 
 2. **Clonar el Repositorio**:
    ```bash
-   git clone https://github.com/nanobrowser/nanobrowser.git
+   git clone https://github.com/Manish5900/quality-pilot.git
    cd nanobrowser
    ```
 
