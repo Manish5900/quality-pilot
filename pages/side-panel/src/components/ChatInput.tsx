@@ -185,14 +185,14 @@ export default function ChatInput({
   return (
     <form
       onSubmit={handleSubmit}
-      className={`overflow-hidden rounded-lg border transition-colors ${disabled ? 'cursor-not-allowed' : 'focus-within:border-sky-400 hover:border-sky-400'} ${isDarkMode ? 'border-slate-700' : ''}`}
+      className={`overflow-hidden rounded-lg border transition-colors ${disabled ? 'cursor-not-allowed' : 'focus-within:border-[#00684A] hover:border-[#00684A]'} ${isDarkMode ? 'border-[#00684A]' : ''}`}
       aria-label={t('chat_input_form')}>
       <div className="flex flex-col">
         {/* File attachments display */}
         {attachedFiles.length > 0 && (
           <div
             className={`flex flex-wrap gap-2 border-b p-2 ${
-              isDarkMode ? 'border-slate-700 bg-slate-800' : 'border-gray-200 bg-gray-50'
+              isDarkMode ? 'border-[#00684A] bg-[#023430]' : 'border-gray-200 bg-gray-50'
             }`}>
             {attachedFiles.map((file, index) => (
               <div
@@ -227,10 +227,10 @@ export default function ChatInput({
           className={`w-full resize-none border-none p-2 focus:outline-none ${
             disabled
               ? isDarkMode
-                ? 'cursor-not-allowed bg-slate-800 text-gray-400'
+                ? 'cursor-not-allowed bg-[#00684A] text-gray-400'
                 : 'cursor-not-allowed bg-gray-100 text-gray-500'
               : isDarkMode
-                ? 'bg-slate-800 text-gray-200'
+                ? 'bg-[#00684A] text-gray-200'
                 : 'bg-white'
           }`}
           placeholder={attachedFiles.length > 0 ? 'Add a message (optional)...' : t('chat_input_placeholder')}
@@ -239,10 +239,10 @@ export default function ChatInput({
 
         <div
           className={`flex items-center justify-between px-2 py-1.5 ${
-            disabled ? (isDarkMode ? 'bg-slate-800' : 'bg-gray-100') : isDarkMode ? 'bg-slate-800' : 'bg-white'
+            disabled ? (isDarkMode ? 'bg-[#00684A]' : 'bg-gray-100') : isDarkMode ? 'bg-[#00684A]' : 'bg-white'
           }`}>
-          <div className="flex gap-2 text-gray-500">
-            {/* File attachment button */}
+          {/* <div className="flex gap-2 text-gray-500">
+            
             <button
               type="button"
               onClick={handleFileSelect}
@@ -259,7 +259,7 @@ export default function ChatInput({
               <span className="text-lg">📎</span>
             </button>
 
-            {/* Hidden file input */}
+         
             <input
               ref={fileInputRef}
               type="file"
@@ -298,7 +298,7 @@ export default function ChatInput({
                 )}
               </button>
             )}
-          </div>
+          </div> */}
 
           {showStopButton ? (
             <button
@@ -321,7 +321,7 @@ export default function ChatInput({
               type="submit"
               disabled={isSendButtonDisabled}
               aria-disabled={isSendButtonDisabled}
-              className={`rounded-md bg-[#19C2FF] px-3 py-1 text-white transition-colors hover:enabled:bg-[#0073DC] ${isSendButtonDisabled ? 'cursor-not-allowed opacity-50' : ''}`}>
+              className={`rounded-md bg-[#00ED64] px-3 py-1 font-semibold text-[#001e2b] transition-colors hover:enabled:bg-[#00ED64]/20 ${isSendButtonDisabled ? 'cursor-not-allowed opacity-50' : ''}`}>
               {t('chat_buttons_send')}
             </button>
           )}

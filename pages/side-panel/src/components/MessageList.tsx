@@ -70,9 +70,7 @@ function MessageBlock({ message, isSameActor, isDarkMode = false }: MessageBlock
             )}
           </div>
           {!isProgress && (
-            <div className={`text-right text-xs ${isDarkMode ? 'text-gray-500' : 'text-gray-300'}`}>
-              {formatTimestamp(message.timestamp)}
-            </div>
+            <div className={`text-right text-xs text-gray-300`}>{formatTimestamp(message.timestamp)}</div>
           )}
         </div>
       </div>

@@ -95,8 +95,8 @@ const BookmarkList: React.FC<BookmarkListProps> = ({
             onDragOver={handleDragOver}
             onDrop={e => handleDrop(e, bookmark.id)}
             className={`group relative rounded-lg p-3 ${
-              isDarkMode ? 'bg-slate-800 hover:bg-slate-700' : 'bg-white hover:bg-sky-50'
-            } border ${isDarkMode ? 'border-slate-700' : 'border-sky-100'}`}>
+              isDarkMode ? 'bg-[#00684A] hover:bg-slate-700' : 'bg-white hover:bg-sky-50'
+            } border ${isDarkMode ? 'border-[#00684A]' : 'border-sky-100'}`}>
             {editingId === bookmark.id ? (
               <div className="flex items-center">
                 <input
